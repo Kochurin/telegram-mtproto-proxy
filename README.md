@@ -22,17 +22,16 @@
 ## Список
 
 <!-- PROXIES:START -->
-Обновлено: **05.12.2026 22:18 UTC** · живых прокси: **7**
+Обновлено: **06.12.2026 03:55 UTC** · живых прокси: **6**
 
 | # | Сервер | Порт | Подключить |
 |---|---|---|---|
-| 1 | `www.zone51.online` | 443 | [Подключить](https://t.me/proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65) |
-| 2 | `ykima.davay.click` | 443 | [Подключить](https://t.me/proxy?server=ykima.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b) |
-| 3 | `rabotaetwork.lol` | 443 | [Подключить](https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c) |
-| 4 | `www.tgda.best` | 443 | [Подключить](https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374) |
+| 1 | `www.tgda.best` | 443 | [Подключить](https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374) |
+| 2 | `www.zone51.online` | 443 | [Подключить](https://t.me/proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65) |
+| 3 | `www.zone51.website` | 443 | [Подключить](https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465) |
+| 4 | `rabotaetwork.lol` | 443 | [Подключить](https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c) |
 | 5 | `max.kimt.click` | 443 | [Подключить](https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b) |
 | 6 | `as.mkim.click` | 443 | [Подключить](https://t.me/proxy?server=as.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b) |
-| 7 | `www.zone51.website` | 443 | [Подключить](https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465) |
 <!-- PROXIES:END -->
 
 ## Для разработчиков
