@@ -22,40 +22,40 @@
 ## Список
 
 <!-- PROXIES:START -->
-Обновлено: **11.12.2026 15:00 UTC** · живых прокси: **30**
+Обновлено: **12.12.2026 07:43 UTC** · живых прокси: **30**
 
 | # | Сервер | Порт | Подключить |
 |---|---|---|---|
-| 1 | `linensierra.heronglade.space` | 8443 | [Подключить](https://t.me/proxy?server=linensierra.heronglade.space&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275) |
-| 2 | `bamboo.ashwren.xyz` | 443 | [Подключить](https://t.me/proxy?server=bamboo.ashwren.xyz&port=443&secret=ee786a515d6869b7b08befd1e6e78fe60c6f7a6f6e2e7275) |
-| 3 | `echo.sorrelbay.xyz` | 8443 | [Подключить](https://t.me/proxy?server=echo.sorrelbay.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c706574726f766963682e7275) |
-| 4 | `meadowriver.heronglade.space` | 443 | [Подключить](https://t.me/proxy?server=meadowriver.heronglade.space&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275) |
-| 5 | `jasmine.kelpmoor.xyz` | 443 | [Подключить](https://t.me/proxy?server=jasmine.kelpmoor.xyz&port=443&secret=ee786a515d6869b7b08befd1e6e78fe60c6f7a6f6e2e7275) |
-| 6 | `rose.sorrelbay.xyz` | 8443 | [Подключить](https://t.me/proxy?server=rose.sorrelbay.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c617669746f2e7275) |
-| 7 | `crest.heronglade.space` | 443 | [Подключить](https://t.me/proxy?server=crest.heronglade.space&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275) |
-| 8 | `tide.heronglade.space` | 8443 | [Подключить](https://t.me/proxy?server=tide.heronglade.space&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275) |
-| 9 | `crest.ashwren.xyz` | 8443 | [Подключить](https://t.me/proxy?server=crest.ashwren.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c786170692e6f7a6f6e2e7275) |
-| 10 | `prismjasmine.sorrelbay.xyz` | 443 | [Подключить](https://t.me/proxy?server=prismjasmine.sorrelbay.xyz&port=443&secret=ee786a515d6869b7b08befd1e6e78fe60c6f7a6f6e2e7275) |
-| 11 | `olive.heronglade.space` | 443 | [Подключить](https://t.me/proxy?server=olive.heronglade.space&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275) |
-| 12 | `robin.heronglade.space` | 8443 | [Подключить](https://t.me/proxy?server=robin.heronglade.space&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275) |
-| 13 | `bayraven.ashwren.xyz` | 443 | [Подключить](https://t.me/proxy?server=bayraven.ashwren.xyz&port=443&secret=ee786a515d6869b7b08befd1e6e78fe60c706574726f766963682e7275) |
-| 14 | `hazel.kelpmoor.xyz` | 8443 | [Подключить](https://t.me/proxy?server=hazel.kelpmoor.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c6f7a6f6e2e7275) |
-| 15 | `fern.velvetwindow.cc` | 443 | [Подключить](https://t.me/proxy?server=fern.velvetwindow.cc&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1706574726f766963682e7275) |
-| 16 | `sapphire.velvetwindow.cc` | 8443 | [Подключить](https://t.me/proxy?server=sapphire.velvetwindow.cc&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1786170692e6f7a6f6e2e7275) |
-| 17 | `apple.kelpmoor.xyz` | 443 | [Подключить](https://t.me/proxy?server=apple.kelpmoor.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa9545262726f777365722e79616e6465782e7275) |
-| 18 | `citrusharvest.sorrelbay.xyz` | 8443 | [Подключить](https://t.me/proxy?server=citrusharvest.sorrelbay.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275) |
-| 19 | `skyridge.heronglade.space` | 8443 | [Подключить](https://t.me/proxy?server=skyridge.heronglade.space&port=8443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9706574726f766963682e7275) |
-| 20 | `moon.ashwren.xyz` | 8443 | [Подключить](https://t.me/proxy?server=moon.ashwren.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275) |
-| 21 | `heron.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=heron.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946865726f6e2e7061706572746561706f742e636f6d) |
-| 22 | `rose.ashwren.xyz` | 8443 | [Подключить](https://t.me/proxy?server=rose.ashwren.xyz&port=8443&secret=eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275) |
-| 23 | `jasmineivory.velvetwindow.cc` | 443 | [Подключить](https://t.me/proxy?server=jasmineivory.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946a61736d696e6569766f72792e76656c76657477696e646f772e6363) |
-| 24 | `jasmineivory.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=jasmineivory.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946a61736d696e6569766f72792e7061706572746561706f742e636f6d) |
-| 25 | `kima.rabotaet.online` | 443 | [Подключить](https://t.me/proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65) |
-| 26 | `max.kimt.click` | 443 | [Подключить](https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b) |
-| 27 | `gem.sorrelbay.xyz` | 443 | [Подключить](https://t.me/proxy?server=gem.sorrelbay.xyz&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c62726f777365722e79616e6465782e7275) |
-| 28 | `moss.kelpmoor.xyz` | 8443 | [Подключить](https://t.me/proxy?server=moss.kelpmoor.xyz&port=8443&secret=eed5807cd8ecfdb9637c270be7d14be62c786170692e6f7a6f6e2e7275) |
-| 29 | `galaxy.velvetwindow.cc` | 443 | [Подключить](https://t.me/proxy?server=galaxy.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9467616c6178792e76656c76657477696e646f772e6363) |
-| 30 | `galaxy.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=galaxy.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9467616c6178792e7061706572746561706f742e636f6d) |
+| 1 | `kima.rabotaet.online` | 443 | [Подключить](https://t.me/proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65) |
+| 2 | `gem.sorrelbay.xyz` | 443 | [Подключить](https://t.me/proxy?server=gem.sorrelbay.xyz&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c62726f777365722e79616e6465782e7275) |
+| 3 | `moss.kelpmoor.xyz` | 8443 | [Подключить](https://t.me/proxy?server=moss.kelpmoor.xyz&port=8443&secret=eed5807cd8ecfdb9637c270be7d14be62c786170692e6f7a6f6e2e7275) |
+| 4 | `galaxy.velvetwindow.cc` | 443 | [Подключить](https://t.me/proxy?server=galaxy.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9467616c6178792e76656c76657477696e646f772e6363) |
+| 5 | `galaxy.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=galaxy.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9467616c6178792e7061706572746561706f742e636f6d) |
+| 6 | `antenna-mzt.live` | 443 | [Подключить](https://t.me/proxy?server=antenna-mzt.live&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665) |
+| 7 | `orchid.sorrelbay.xyz` | 8443 | [Подключить](https://t.me/proxy?server=orchid.sorrelbay.xyz&port=8443&secret=eed5807cd8ecfdb9637c270be7d14be62c617669746f2e7275) |
+| 8 | `gem.ashwren.xyz` | 443 | [Подключить](https://t.me/proxy?server=gem.ashwren.xyz&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275) |
+| 9 | `sedge.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=sedge.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1706574726f766963682e7275) |
+| 10 | `silk.velvetwindow.cc` | 8443 | [Подключить](https://t.me/proxy?server=silk.velvetwindow.cc&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1786170692e6f7a6f6e2e7275) |
+| 11 | `dunefox.kelpmoor.xyz` | 8443 | [Подключить](https://t.me/proxy?server=dunefox.kelpmoor.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c786170692e6f7a6f6e2e7275) |
+| 12 | `valenki.kemerovo.online` | 443 | [Подключить](https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
+| 13 | `arborpebble.heronglade.space` | 8443 | [Подключить](https://t.me/proxy?server=arborpebble.heronglade.space&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275) |
+| 14 | `ridgeecho.ashwren.xyz` | 443 | [Подключить](https://t.me/proxy?server=ridgeecho.ashwren.xyz&port=443&secret=ee786a515d6869b7b08befd1e6e78fe60c6f7a6f6e2e7275) |
+| 15 | `pixel.kelpmoor.xyz` | 8443 | [Подключить](https://t.me/proxy?server=pixel.kelpmoor.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c617669746f2e7275) |
+| 16 | `linensierra.heronglade.space` | 8443 | [Подключить](https://t.me/proxy?server=linensierra.heronglade.space&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275) |
+| 17 | `bamboo.ashwren.xyz` | 443 | [Подключить](https://t.me/proxy?server=bamboo.ashwren.xyz&port=443&secret=ee786a515d6869b7b08befd1e6e78fe60c6f7a6f6e2e7275) |
+| 18 | `echo.sorrelbay.xyz` | 8443 | [Подключить](https://t.me/proxy?server=echo.sorrelbay.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c706574726f766963682e7275) |
+| 19 | `meadowriver.heronglade.space` | 443 | [Подключить](https://t.me/proxy?server=meadowriver.heronglade.space&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275) |
+| 20 | `jasmine.kelpmoor.xyz` | 443 | [Подключить](https://t.me/proxy?server=jasmine.kelpmoor.xyz&port=443&secret=ee786a515d6869b7b08befd1e6e78fe60c6f7a6f6e2e7275) |
+| 21 | `ivypixel.ashwren.xyz` | 443 | [Подключить](https://t.me/proxy?server=ivypixel.ashwren.xyz&port=443&secret=eed0450101fce8281130d2793e5efdcaeb62726f777365722e79616e6465782e7275) |
+| 22 | `garden.kelpmoor.xyz` | 8443 | [Подключить](https://t.me/proxy?server=garden.kelpmoor.xyz&port=8443&secret=eed0450101fce8281130d2793e5efdcaeb6f7a6f6e2e7275) |
+| 23 | `sprucetulip.velvetwindow.cc` | 443 | [Подключить](https://t.me/proxy?server=sprucetulip.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9473707275636574756c69702e76656c76657477696e646f772e6363) |
+| 24 | `sprucetulip.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=sprucetulip.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9473707275636574756c69702e7061706572746561706f742e636f6d) |
+| 25 | `autumnecho.kelpmoor.xyz` | 8443 | [Подключить](https://t.me/proxy?server=autumnecho.kelpmoor.xyz&port=8443&secret=eeb7e968928916916a7bed06e219ce81266f7a6f6e2e7275) |
+| 26 | `arbor.sorrelbay.xyz` | 443 | [Подключить](https://t.me/proxy?server=arbor.sorrelbay.xyz&port=443&secret=eeb7e968928916916a7bed06e219ce812662726f777365722e79616e6465782e7275) |
+| 27 | `blossom.ashwren.xyz` | 8443 | [Подключить](https://t.me/proxy?server=blossom.ashwren.xyz&port=8443&secret=eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275) |
+| 28 | `redflag.yazaebalsyadelatproxy.com` | 443 | [Подключить](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) |
+| 29 | `anchorvalley.kelpmoor.xyz` | 443 | [Подключить](https://t.me/proxy?server=anchorvalley.kelpmoor.xyz&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c6f7a6f6e2e7275) |
+| 30 | `gem.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=gem.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9467656d2e7061706572746561706f742e636f6d) |
 <!-- PROXIES:END -->
 
 ## Для разработчиков
