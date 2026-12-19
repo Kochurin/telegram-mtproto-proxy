@@ -1,6 +1,12 @@
 {
- "updated": "18.12.2026 21:57 UTC",
+ "updated": "19.12.2026 01:16 UTC",
  "proxies": [
+  {
+   "server": "valenki.kemerovo.online",
+   "port": 443,
+   "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
+   "link": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
+  },
   {
    "server": "ivy.kelpmoor.xyz",
    "port": 8443,
@@ -116,10 +122,10 @@
    "link": "https://t.me/proxy?server=w2s2.wrentrail.cfd&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b56773273322e7772656e747261696c2e636664"
   },
   {
-   "server": "w2s1.wrentrail.cfd",
+   "server": "fieldmaple.jlpokcu-6e3-cmc.ink",
    "port": 8443,
-   "secret": "eecaf069ca63b45ad53e55bb6d55b45b56773273312e7772656e747261696c2e636664",
-   "link": "https://t.me/proxy?server=w2s1.wrentrail.cfd&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b56773273312e7772656e747261696c2e636664"
+   "secret": "ee065f62c0af4d52a67f9ba6973d57b8d8706574726f766963682e7275",
+   "link": "https://t.me/proxy?server=fieldmaple.jlpokcu-6e3-cmc.ink&port=8443&secret=ee065f62c0af4d52a67f9ba6973d57b8d8706574726f766963682e7275"
   },
   {
    "server": "waterlily.paperteapot.com",
@@ -174,12 +180,6 @@
    "port": 443,
    "secret": "ee4e2d628a4bc2358ba87e38c8d56f4c77617669746f2e7275",
    "link": "https://t.me/proxy?server=fern.sorrelbay.xyz&port=443&secret=ee4e2d628a4bc2358ba87e38c8d56f4c77617669746f2e7275"
-  },
-  {
-   "server": "cherrylark.heronglade.space",
-   "port": 443,
-   "secret": "eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275",
-   "link": "https://t.me/proxy?server=cherrylark.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275"
   }
  ]
 }
