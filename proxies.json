@@ -1,6 +1,24 @@
 {
- "updated": "19.12.2026 17:38 UTC",
+ "updated": "19.12.2026 21:15 UTC",
  "proxies": [
+  {
+   "server": "citrusharvest.sorrelbay.xyz",
+   "port": 8443,
+   "secret": "ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275",
+   "link": "https://t.me/proxy?server=citrusharvest.sorrelbay.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275"
+  },
+  {
+   "server": "skyridge.heronglade.space",
+   "port": 8443,
+   "secret": "eeb682303bbbaf9f694c76300ce2b0f0b9706574726f766963682e7275",
+   "link": "https://t.me/proxy?server=skyridge.heronglade.space&port=8443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9706574726f766963682e7275"
+  },
+  {
+   "server": "www.zone51.online",
+   "port": 443,
+   "secret": "eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65",
+   "link": "https://t.me/proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65"
+  },
   {
    "server": "www.tgda.best",
    "port": 443,
@@ -104,22 +122,22 @@
    "link": "https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
   },
   {
-   "server": "reef.sorrelbay.xyz",
+   "server": "oakbrook.paperteapot.com",
    "port": 443,
-   "secret": "ee98647a841202bfaad8464ac5e6e03a68617669746f2e7275",
-   "link": "https://t.me/proxy?server=reef.sorrelbay.xyz&port=443&secret=ee98647a841202bfaad8464ac5e6e03a68617669746f2e7275"
+   "secret": "ee526aa6277458ca6e1d686996ce56d2136f616b62726f6f6b2e7061706572746561706f742e636f6d",
+   "link": "https://t.me/proxy?server=oakbrook.paperteapot.com&port=443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b62726f6f6b2e7061706572746561706f742e636f6d"
   },
   {
-   "server": "fern.sorrelbay.xyz",
+   "server": "silk.velvetwindow.cc",
    "port": 8443,
-   "secret": "ee98647a841202bfaad8464ac5e6e03a686f7a6f6e2e7275",
-   "link": "https://t.me/proxy?server=fern.sorrelbay.xyz&port=8443&secret=ee98647a841202bfaad8464ac5e6e03a686f7a6f6e2e7275"
+   "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a1786170692e6f7a6f6e2e7275",
+   "link": "https://t.me/proxy?server=silk.velvetwindow.cc&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1786170692e6f7a6f6e2e7275"
   },
   {
-   "server": "solarprism.heronglade.space",
-   "port": 443,
-   "secret": "eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275",
-   "link": "https://t.me/proxy?server=solarprism.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275"
+   "server": "dunefox.kelpmoor.xyz",
+   "port": 8443,
+   "secret": "ee786a515d6869b7b08befd1e6e78fe60c786170692e6f7a6f6e2e7275",
+   "link": "https://t.me/proxy?server=dunefox.kelpmoor.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c786170692e6f7a6f6e2e7275"
   },
   {
    "server": "oakpath.paperteapot.com",
@@ -162,24 +180,6 @@
    "port": 443,
    "secret": "ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
    "link": "https://t.me/proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275"
-  },
-  {
-   "server": "mist.tarvenlogic.com",
-   "port": 8443,
-   "secret": "ee698308788122cbabc4d9068e526f33cb6d6973742e74617276656e6c6f6769632e636f6d",
-   "link": "https://t.me/proxy?server=mist.tarvenlogic.com&port=8443&secret=ee698308788122cbabc4d9068e526f33cb6d6973742e74617276656e6c6f6769632e636f6d"
-  },
-  {
-   "server": "alderhaven.brenktech.com",
-   "port": 443,
-   "secret": "ee698308788122cbabc4d9068e526f33cb616c646572686176656e2e6272656e6b746563682e636f6d",
-   "link": "https://t.me/proxy?server=alderhaven.brenktech.com&port=443&secret=ee698308788122cbabc4d9068e526f33cb616c646572686176656e2e6272656e6b746563682e636f6d"
-  },
-  {
-   "server": "bay.tarvenlogic.com",
-   "port": 8443,
-   "secret": "ee698308788122cbabc4d9068e526f33cb6261792e74617276656e6c6f6769632e636f6d",
-   "link": "https://t.me/proxy?server=bay.tarvenlogic.com&port=8443&secret=ee698308788122cbabc4d9068e526f33cb6261792e74617276656e6c6f6769632e636f6d"
   }
  ]
 }
