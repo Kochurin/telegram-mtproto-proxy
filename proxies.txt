@@ -1,3 +1,7 @@
+https://t.me/proxy?server=silk.velvetwindow.cc&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=dunefox.kelpmoor.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=oakpath.paperteapot.com&port=443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b706174682e7061706572746561706f742e636f6d
+https://t.me/proxy?server=ash.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136173682e636f7276656c6c616e652e636f6d
 https://t.me/proxy?server=ridgeecho.ashwren.xyz&port=443&secret=ee786a515d6869b7b08befd1e6e78fe60c6f7a6f6e2e7275
 https://t.me/proxy?server=pixel.kelpmoor.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c617669746f2e7275
 https://t.me/proxy?server=aldermeadow.brenktech.com&port=443&secret=ee698308788122cbabc4d9068e526f33cb616c6465726d6561646f772e6272656e6b746563682e636f6d
@@ -12,12 +16,11 @@ https://t.me/proxy?server=waterlily.paperteapot.com&port=8443&secret=ee065f62c0a
 https://t.me/proxy?server=juniperfield.paperteapot.com&port=8443&secret=ee065f62c0af4d52a67f9ba6973d57b8d86a756e697065726669656c642e7061706572746561706f742e636f6d
 https://t.me/proxy?server=sapphire.velvetwindow.cc&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=citrusharvest.sorrelbay.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=skyridge.heronglade.space&port=8443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9706574726f766963682e7275
-https://t.me/proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65
-https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374
-https://t.me/proxy?server=reef.sorrelbay.xyz&port=8443&secret=ee4e2d628a4bc2358ba87e38c8d56f4c77786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=ashlake.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a16173686c616b652e7061706572746561706f742e636f6d
+https://t.me/proxy?server=oaklake.paperteapot.com&port=443&secret=eea0c4ef5deebda534a084aef9287c01ff6f616b6c616b652e7061706572746561706f742e636f6d
+https://t.me/proxy?server=gem.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9467656d2e7061706572746561706f742e636f6d
+https://t.me/proxy?server=oakbrook.paperteapot.com&port=8443&secret=eea0c4ef5deebda534a084aef9287c01ff6f616b62726f6f6b2e7061706572746561706f742e636f6d
 https://t.me/proxy?server=river.corvellane.com&port=443&secret=eea0c4ef5deebda534a084aef9287c01ff72697665722e636f7276656c6c616e652e636f6d
-https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c
 https://t.me/proxy?server=pine.tarvenlogic.com&port=443&secret=ee672d90684641cc6872c26a8df8bb861c70696e652e74617276656e6c6f6769632e636f6d
 https://t.me/proxy?server=aldermeadow.brenktech.com&port=8443&secret=ee672d90684641cc6872c26a8df8bb861c616c6465726d6561646f772e6272656e6b746563682e636f6d
 https://t.me/proxy?server=pinehaven.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e65686176656e2e7061706572746561706f742e636f6d
@@ -25,6 +28,3 @@ https://t.me/proxy?server=ashridge.paperteapot.com&port=8443&secret=ee8e1c710afb
 https://t.me/proxy?server=heron.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946865726f6e2e7061706572746561706f742e636f6d
 https://t.me/proxy?server=alderpath.brenktech.com&port=443&secret=ee672d90684641cc6872c26a8df8bb861c616c646572706174682e6272656e6b746563682e636f6d
 https://t.me/proxy?server=jasmineivory.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946a61736d696e6569766f72792e7061706572746561706f742e636f6d
-https://t.me/proxy?server=alderbrook.brenktech.com&port=443&secret=ee672d90684641cc6872c26a8df8bb861c616c64657262726f6f6b2e6272656e6b746563682e636f6d
-https://t.me/proxy?server=oak.tarvenlogic.com&port=8443&secret=ee672d90684641cc6872c26a8df8bb861c6f616b2e74617276656e6c6f6769632e636f6d
-https://t.me/proxy?server=galaxy.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9467616c6178792e7061706572746561706f742e636f6d
