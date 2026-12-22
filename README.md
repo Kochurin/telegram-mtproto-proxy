@@ -7,9 +7,9 @@
   <a href="https://t.me/SkyrimVPN_bot?start=gitproxy"><b>VPN</b></a>
 </p>
 
-Бесплатные MTProto-прокси для Telegram. Список обновляется сам каждый час: скрипт берёт свежие прокси из канала [@mtpproxytg](https://t.me/mtpproxytg) и оставляет только те, что отвечают
+Бесплатные MTProto-прокси для Telegram. Список обновляется сам несколько раз в день: скрипт берёт свежие прокси из канала [@mtpproxytg](https://t.me/mtpproxytg) и оставляет только те, что отвечают
 
-*Free MTProto proxies for Telegram, updated hourly*
+*Free MTProto proxies for Telegram, updated several times a day*
 
 ## Как подключить
 
@@ -69,5 +69,5 @@
 ## Ссылки
 
 - Прокси каждый час: [@mtpproxytg](https://t.me/mtpproxytg)
-- VPN, который работает на мобильном интернете с белыми списками: [@SkyrimVPN_bot](https://t.me/SkyrimVPN_bot?start=gitproxy) · [сайт](https://skyrim.connecto.lol/?utm_source=gitproxy)
+- VPN, который работает на мобильном интернете с белыми списками: [@SkyrimVPN_bot](https://t.me/SkyrimVPN_bot?start=gitproxy) · [сайт](https://skyrim.connecto.click/?utm_source=gitproxy)
 - Как быть с белыми списками на мобильном: [гайд](https://github.com/Kochurin/whitelist-guide)
