@@ -22,40 +22,40 @@
 ## Список
 
 <!-- PROXIES:START -->
-Обновлено: **22.12.2026 19:17 UTC** · живых прокси: **30**
+Обновлено: **23.12.2026 00:28 UTC** · живых прокси: **30**
 
 | # | Сервер | Порт | Подключить |
 |---|---|---|---|
-| 1 | `river.corvellane.com` | 443 | [Подключить](https://t.me/proxy?server=river.corvellane.com&port=443&secret=eea0c4ef5deebda534a084aef9287c01ff72697665722e636f7276656c6c616e652e636f6d) |
-| 2 | `pine.tarvenlogic.com` | 443 | [Подключить](https://t.me/proxy?server=pine.tarvenlogic.com&port=443&secret=ee672d90684641cc6872c26a8df8bb861c70696e652e74617276656e6c6f6769632e636f6d) |
-| 3 | `pinehaven.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=pinehaven.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e65686176656e2e7061706572746561706f742e636f6d) |
-| 4 | `ashridge.paperteapot.com` | 8443 | [Подключить](https://t.me/proxy?server=ashridge.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a161736872696467652e7061706572746561706f742e636f6d) |
-| 5 | `heron.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=heron.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946865726f6e2e7061706572746561706f742e636f6d) |
-| 6 | `alderpath.brenktech.com` | 443 | [Подключить](https://t.me/proxy?server=alderpath.brenktech.com&port=443&secret=ee672d90684641cc6872c26a8df8bb861c616c646572706174682e6272656e6b746563682e636f6d) |
-| 7 | `jasmineivory.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=jasmineivory.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946a61736d696e6569766f72792e7061706572746561706f742e636f6d) |
-| 8 | `alderbrook.brenktech.com` | 443 | [Подключить](https://t.me/proxy?server=alderbrook.brenktech.com&port=443&secret=ee672d90684641cc6872c26a8df8bb861c616c64657262726f6f6b2e6272656e6b746563682e636f6d) |
-| 9 | `oak.tarvenlogic.com` | 8443 | [Подключить](https://t.me/proxy?server=oak.tarvenlogic.com&port=8443&secret=ee672d90684641cc6872c26a8df8bb861c6f616b2e74617276656e6c6f6769632e636f6d) |
-| 10 | `galaxy.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=galaxy.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9467616c6178792e7061706572746561706f742e636f6d) |
-| 11 | `bay.corvellane.com` | 8443 | [Подключить](https://t.me/proxy?server=bay.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136261792e636f7276656c6c616e652e636f6d) |
-| 12 | `oakhaven.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=oakhaven.paperteapot.com&port=443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b686176656e2e7061706572746561706f742e636f6d) |
-| 13 | `oak.corvellane.com` | 8443 | [Подключить](https://t.me/proxy?server=oak.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b2e636f7276656c6c616e652e636f6d) |
-| 14 | `oakbrook.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=oakbrook.paperteapot.com&port=443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b62726f6f6b2e7061706572746561706f742e636f6d) |
-| 15 | `silk.velvetwindow.cc` | 8443 | [Подключить](https://t.me/proxy?server=silk.velvetwindow.cc&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1786170692e6f7a6f6e2e7275) |
-| 16 | `dunefox.kelpmoor.xyz` | 8443 | [Подключить](https://t.me/proxy?server=dunefox.kelpmoor.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c786170692e6f7a6f6e2e7275) |
-| 17 | `oakpath.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=oakpath.paperteapot.com&port=443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b706174682e7061706572746561706f742e636f6d) |
-| 18 | `ash.corvellane.com` | 8443 | [Подключить](https://t.me/proxy?server=ash.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136173682e636f7276656c6c616e652e636f6d) |
-| 19 | `oakpath.paperteapot.com` | 8443 | [Подключить](https://t.me/proxy?server=oakpath.paperteapot.com&port=8443&secret=eeeb6aa67c9a2a2c8f67b23b1aee1f2ae26f616b706174682e7061706572746561706f742e636f6d) |
-| 20 | `cedarlake.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=cedarlake.paperteapot.com&port=443&secret=eeeb6aa67c9a2a2c8f67b23b1aee1f2ae263656461726c616b652e7061706572746561706f742e636f6d) |
-| 21 | `alderhaven.brenktech.com` | 443 | [Подключить](https://t.me/proxy?server=alderhaven.brenktech.com&port=443&secret=eedde249c7c14c3cd7e481823a3454c0e1616c646572686176656e2e6272656e6b746563682e636f6d) |
-| 22 | `mist.tarvenlogic.com` | 8443 | [Подключить](https://t.me/proxy?server=mist.tarvenlogic.com&port=8443&secret=eedde249c7c14c3cd7e481823a3454c0e16d6973742e74617276656e6c6f6769632e636f6d) |
-| 23 | `pine.corvellane.com` | 8443 | [Подключить](https://t.me/proxy?server=pine.corvellane.com&port=8443&secret=eeeb6aa67c9a2a2c8f67b23b1aee1f2ae270696e652e636f7276656c6c616e652e636f6d) |
-| 24 | `river.tarvenlogic.com` | 443 | [Подключить](https://t.me/proxy?server=river.tarvenlogic.com&port=443&secret=eedde249c7c14c3cd7e481823a3454c0e172697665722e74617276656e6c6f6769632e636f6d) |
-| 25 | `breezeplum.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=breezeplum.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94627265657a65706c756d2e7061706572746561706f742e636f6d) |
-| 26 | `garden.kelpmoor.xyz` | 8443 | [Подключить](https://t.me/proxy?server=garden.kelpmoor.xyz&port=8443&secret=eed0450101fce8281130d2793e5efdcaeb6f7a6f6e2e7275) |
-| 27 | `pine.tarvenlogic.com` | 8443 | [Подключить](https://t.me/proxy?server=pine.tarvenlogic.com&port=8443&secret=eedde249c7c14c3cd7e481823a3454c0e170696e652e74617276656e6c6f6769632e636f6d) |
-| 28 | `sprucetulip.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=sprucetulip.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9473707275636574756c69702e7061706572746561706f742e636f6d) |
-| 29 | `pinelake.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=pinelake.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e656c616b652e7061706572746561706f742e636f6d) |
-| 30 | `ashbrook.paperteapot.com` | 8443 | [Подключить](https://t.me/proxy?server=ashbrook.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a161736862726f6f6b2e7061706572746561706f742e636f6d) |
+| 1 | `ashlake.paperteapot.com` | 8443 | [Подключить](https://t.me/proxy?server=ashlake.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a16173686c616b652e7061706572746561706f742e636f6d) |
+| 2 | `oaklake.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=oaklake.paperteapot.com&port=443&secret=eea0c4ef5deebda534a084aef9287c01ff6f616b6c616b652e7061706572746561706f742e636f6d) |
+| 3 | `gem.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=gem.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9467656d2e7061706572746561706f742e636f6d) |
+| 4 | `oakbrook.paperteapot.com` | 8443 | [Подключить](https://t.me/proxy?server=oakbrook.paperteapot.com&port=8443&secret=eea0c4ef5deebda534a084aef9287c01ff6f616b62726f6f6b2e7061706572746561706f742e636f6d) |
+| 5 | `river.corvellane.com` | 443 | [Подключить](https://t.me/proxy?server=river.corvellane.com&port=443&secret=eea0c4ef5deebda534a084aef9287c01ff72697665722e636f7276656c6c616e652e636f6d) |
+| 6 | `pine.tarvenlogic.com` | 443 | [Подключить](https://t.me/proxy?server=pine.tarvenlogic.com&port=443&secret=ee672d90684641cc6872c26a8df8bb861c70696e652e74617276656e6c6f6769632e636f6d) |
+| 7 | `pinehaven.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=pinehaven.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e65686176656e2e7061706572746561706f742e636f6d) |
+| 8 | `ashridge.paperteapot.com` | 8443 | [Подключить](https://t.me/proxy?server=ashridge.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a161736872696467652e7061706572746561706f742e636f6d) |
+| 9 | `heron.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=heron.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946865726f6e2e7061706572746561706f742e636f6d) |
+| 10 | `alderpath.brenktech.com` | 443 | [Подключить](https://t.me/proxy?server=alderpath.brenktech.com&port=443&secret=ee672d90684641cc6872c26a8df8bb861c616c646572706174682e6272656e6b746563682e636f6d) |
+| 11 | `jasmineivory.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=jasmineivory.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946a61736d696e6569766f72792e7061706572746561706f742e636f6d) |
+| 12 | `alderbrook.brenktech.com` | 443 | [Подключить](https://t.me/proxy?server=alderbrook.brenktech.com&port=443&secret=ee672d90684641cc6872c26a8df8bb861c616c64657262726f6f6b2e6272656e6b746563682e636f6d) |
+| 13 | `oak.tarvenlogic.com` | 8443 | [Подключить](https://t.me/proxy?server=oak.tarvenlogic.com&port=8443&secret=ee672d90684641cc6872c26a8df8bb861c6f616b2e74617276656e6c6f6769632e636f6d) |
+| 14 | `galaxy.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=galaxy.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9467616c6178792e7061706572746561706f742e636f6d) |
+| 15 | `bay.corvellane.com` | 8443 | [Подключить](https://t.me/proxy?server=bay.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136261792e636f7276656c6c616e652e636f6d) |
+| 16 | `oakhaven.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=oakhaven.paperteapot.com&port=443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b686176656e2e7061706572746561706f742e636f6d) |
+| 17 | `oak.corvellane.com` | 8443 | [Подключить](https://t.me/proxy?server=oak.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b2e636f7276656c6c616e652e636f6d) |
+| 18 | `oakbrook.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=oakbrook.paperteapot.com&port=443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b62726f6f6b2e7061706572746561706f742e636f6d) |
+| 19 | `mist.kestrobyte.com` | 443 | [Подключить](https://t.me/proxy?server=mist.kestrobyte.com&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d6d6973742e6b657374726f627974652e636f6d) |
+| 20 | `pinepath.paperteapot.com` | 8443 | [Подключить](https://t.me/proxy?server=pinepath.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e65706174682e7061706572746561706f742e636f6d) |
+| 21 | `ashhaven.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=ashhaven.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1617368686176656e2e7061706572746561706f742e636f6d) |
+| 22 | `rabotaetwork.lol` | 443 | [Подключить](https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c) |
+| 23 | `oakpath.paperteapot.com` | 8443 | [Подключить](https://t.me/proxy?server=oakpath.paperteapot.com&port=8443&secret=eeeb6aa67c9a2a2c8f67b23b1aee1f2ae26f616b706174682e7061706572746561706f742e636f6d) |
+| 24 | `cedarlake.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=cedarlake.paperteapot.com&port=443&secret=eeeb6aa67c9a2a2c8f67b23b1aee1f2ae263656461726c616b652e7061706572746561706f742e636f6d) |
+| 25 | `alderhaven.brenktech.com` | 443 | [Подключить](https://t.me/proxy?server=alderhaven.brenktech.com&port=443&secret=eedde249c7c14c3cd7e481823a3454c0e1616c646572686176656e2e6272656e6b746563682e636f6d) |
+| 26 | `mist.tarvenlogic.com` | 8443 | [Подключить](https://t.me/proxy?server=mist.tarvenlogic.com&port=8443&secret=eedde249c7c14c3cd7e481823a3454c0e16d6973742e74617276656e6c6f6769632e636f6d) |
+| 27 | `pine.corvellane.com` | 8443 | [Подключить](https://t.me/proxy?server=pine.corvellane.com&port=8443&secret=eeeb6aa67c9a2a2c8f67b23b1aee1f2ae270696e652e636f7276656c6c616e652e636f6d) |
+| 28 | `river.tarvenlogic.com` | 443 | [Подключить](https://t.me/proxy?server=river.tarvenlogic.com&port=443&secret=eedde249c7c14c3cd7e481823a3454c0e172697665722e74617276656e6c6f6769632e636f6d) |
+| 29 | `breezeplum.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=breezeplum.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94627265657a65706c756d2e7061706572746561706f742e636f6d) |
+| 30 | `garden.kelpmoor.xyz` | 8443 | [Подключить](https://t.me/proxy?server=garden.kelpmoor.xyz&port=8443&secret=eed0450101fce8281130d2793e5efdcaeb6f7a6f6e2e7275) |
 <!-- PROXIES:END -->
 
 ## Для разработчиков
