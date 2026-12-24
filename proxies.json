@@ -1,6 +1,12 @@
 {
- "updated": "24.12.2026 15:09 UTC",
+ "updated": "24.12.2026 16:28 UTC",
  "proxies": [
+  {
+   "server": "ashbrook.paperteapot.com",
+   "port": 443,
+   "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a161736862726f6f6b2e7061706572746561706f742e636f6d",
+   "link": "https://t.me/proxy?server=ashbrook.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a161736862726f6f6b2e7061706572746561706f742e636f6d"
+  },
   {
    "server": "mist.kestrobyte.com",
    "port": 443,
@@ -98,10 +104,10 @@
    "link": "https://t.me/proxy?server=pinemeadow.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e656d6561646f772e7061706572746561706f742e636f6d"
   },
   {
-   "server": "ashlake.paperteapot.com",
-   "port": 8443,
-   "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a16173686c616b652e7061706572746561706f742e636f6d",
-   "link": "https://t.me/proxy?server=ashlake.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a16173686c616b652e7061706572746561706f742e636f6d"
+   "server": "www.tgda.best",
+   "port": 443,
+   "secret": "ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
+   "link": "https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374"
   },
   {
    "server": "pinehaven.paperteapot.com",
@@ -174,12 +180,6 @@
    "port": 443,
    "secret": "eec5bbe0ed68c9f428239fa449e6d1a8b6636f766572696467652e6272656e6b746563682e636f6d",
    "link": "https://t.me/proxy?server=coveridge.brenktech.com&port=443&secret=eec5bbe0ed68c9f428239fa449e6d1a8b6636f766572696467652e6272656e6b746563682e636f6d"
-  },
-  {
-   "server": "covepath.brenktech.com",
-   "port": 8443,
-   "secret": "ee3d8ba8401e491a8776436118cc34bee8636f7665706174682e6272656e6b746563682e636f6d",
-   "link": "https://t.me/proxy?server=covepath.brenktech.com&port=8443&secret=ee3d8ba8401e491a8776436118cc34bee8636f7665706174682e6272656e6b746563682e636f6d"
   }
  ]
 }
