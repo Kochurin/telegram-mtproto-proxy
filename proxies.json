@@ -1,5 +1,5 @@
 {
- "updated": "23.12.2026 20:39 UTC",
+ "updated": "24.12.2026 01:26 UTC",
  "proxies": [
   {
    "server": "alderhaven.brenktech.com",
@@ -98,6 +98,12 @@
    "link": "https://t.me/proxy?server=river.corvellane.com&port=443&secret=eea0c4ef5deebda534a084aef9287c01ff72697665722e636f7276656c6c616e652e636f6d"
   },
   {
+   "server": "max.kimt.click",
+   "port": 443,
+   "secret": "ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b",
+   "link": "https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b"
+  },
+  {
    "server": "redflag.yazaebalsyadelatproxy.uk",
    "port": 443,
    "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363",
@@ -108,12 +114,6 @@
    "port": 443,
    "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363",
    "link": "https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
-  },
-  {
-   "server": "yostavpn.casacam.net",
-   "port": 443,
-   "secret": "eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574",
-   "link": "https://t.me/proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574"
   },
   {
    "server": "aldermeadow.brenktech.com",

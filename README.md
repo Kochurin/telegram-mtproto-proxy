@@ -22,7 +22,7 @@
 ## Список
 
 <!-- PROXIES:START -->
-Обновлено: **23.12.2026 20:39 UTC** · живых прокси: **30**
+Обновлено: **24.12.2026 01:26 UTC** · живых прокси: **30**
 
 | # | Сервер | Порт | Подключить |
 |---|---|---|---|
@@ -42,9 +42,9 @@
 | 14 | `gem.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=gem.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9467656d2e7061706572746561706f742e636f6d) |
 | 15 | `oakbrook.paperteapot.com` | 8443 | [Подключить](https://t.me/proxy?server=oakbrook.paperteapot.com&port=8443&secret=eea0c4ef5deebda534a084aef9287c01ff6f616b62726f6f6b2e7061706572746561706f742e636f6d) |
 | 16 | `river.corvellane.com` | 443 | [Подключить](https://t.me/proxy?server=river.corvellane.com&port=443&secret=eea0c4ef5deebda534a084aef9287c01ff72697665722e636f7276656c6c616e652e636f6d) |
-| 17 | `redflag.yazaebalsyadelatproxy.uk` | 443 | [Подключить](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) |
-| 18 | `redflag.yazaebalsyadelatproxy.com` | 443 | [Подключить](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) |
-| 19 | `yostavpn.casacam.net` | 443 | [Подключить](https://t.me/proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574) |
+| 17 | `max.kimt.click` | 443 | [Подключить](https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b) |
+| 18 | `redflag.yazaebalsyadelatproxy.uk` | 443 | [Подключить](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) |
+| 19 | `redflag.yazaebalsyadelatproxy.com` | 443 | [Подключить](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) |
 | 20 | `aldermeadow.brenktech.com` | 8443 | [Подключить](https://t.me/proxy?server=aldermeadow.brenktech.com&port=8443&secret=eec5bbe0ed68c9f428239fa449e6d1a8b6616c6465726d6561646f772e6272656e6b746563682e636f6d) |
 | 21 | `coveridge.brenktech.com` | 443 | [Подключить](https://t.me/proxy?server=coveridge.brenktech.com&port=443&secret=eec5bbe0ed68c9f428239fa449e6d1a8b6636f766572696467652e6272656e6b746563682e636f6d) |
 | 22 | `covepath.brenktech.com` | 8443 | [Подключить](https://t.me/proxy?server=covepath.brenktech.com&port=8443&secret=ee3d8ba8401e491a8776436118cc34bee8636f7665706174682e6272656e6b746563682e636f6d) |
