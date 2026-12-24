@@ -36,6 +36,12 @@
 | 8 | `pinelake.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=pinelake.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e656c616b652e7061706572746561706f742e636f6d) |
 | 9 | `ashbrook.paperteapot.com` | 8443 | [Подключить](https://t.me/proxy?server=ashbrook.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a161736862726f6f6b2e7061706572746561706f742e636f6d) |
 | 10 | `heathbrook.dornavolt.com` | 443 | [Подключить](https://t.me/proxy?server=heathbrook.dornavolt.com&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d686561746862726f6f6b2e646f726e61766f6c742e636f6d) |
+
+<details>
+<summary>Ещё 20</summary>
+
+| # | Сервер | Порт | Подключить |
+|---|---|---|---|
 | 11 | `birchpath.dornavolt.com` | 8443 | [Подключить](https://t.me/proxy?server=birchpath.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d6269726368706174682e646f726e61766f6c742e636f6d) |
 | 12 | `pinemeadow.paperteapot.com` | 443 | [Подключить](https://t.me/proxy?server=pinemeadow.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e656d6561646f772e7061706572746561706f742e636f6d) |
 | 13 | `ashlake.paperteapot.com` | 8443 | [Подключить](https://t.me/proxy?server=ashlake.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a16173686c616b652e7061706572746561706f742e636f6d) |
@@ -56,7 +62,21 @@
 | 28 | `birchridge.dornavolt.com` | 8443 | [Подключить](https://t.me/proxy?server=birchridge.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d626972636872696467652e646f726e61766f6c742e636f6d) |
 | 29 | `alderlake.brenktech.com` | 8443 | [Подключить](https://t.me/proxy?server=alderlake.brenktech.com&port=8443&secret=eec5bbe0ed68c9f428239fa449e6d1a8b6616c6465726c616b652e6272656e6b746563682e636f6d) |
 | 30 | `mist.tarvenlogic.com` | 443 | [Подключить](https://t.me/proxy?server=mist.tarvenlogic.com&port=443&secret=eec5bbe0ed68c9f428239fa449e6d1a8b66d6973742e74617276656e6c6f6769632e636f6d) |
+
+</details>
 <!-- PROXIES:END -->
+
+## Telegram заработал, а остальное нет?
+
+Прокси открывает только Telegram. Для YouTube, Instagram, Discord и ChatGPT нужен VPN
+
+**[Попробовать SkyrimVPN 3 дня бесплатно](https://t.me/SkyrimVPN_bot?start=gitproxy)**
+
+- На мобильном интернете с белыми списками выбирайте «Мобильный | АВТО»
+- 3 устройства в подписке, трафик без лимита, 50+ серверов в 20+ странах
+- Дальше от 250 ₽ в месяц
+
+Telegram не открывается совсем? Оформите [на сайте](https://skyrim.connecto.click/?utm_source=gitproxy), вход по почте, 3 дня там стоят 15 ₽
 
 ## Для разработчиков
 

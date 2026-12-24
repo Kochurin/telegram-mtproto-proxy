@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 CHANNEL = "https://t.me/s/mtpproxytg"
 PAGES = 3          # сколько страниц канала просмотреть (по ~20 постов)
 LIMIT = 30         # сколько живых прокси показывать
+SHOWN = 10         # сколько строк таблицы видно сразу, остальные под спойлером
 TIMEOUT = 4
 
 
@@ -59,9 +60,11 @@ def main():
         f.write("\n".join(link(p) for p in ok) + "\n")
     with open("proxies.json", "w", encoding="utf-8") as f:
         json.dump({"updated": now, "proxies": [{"server": s, "port": pt, "secret": sc, "link": link((s, pt, sc))} for s, pt, sc in ok]}, f, ensure_ascii=False, indent=1)
-    rows = ["| # | Сервер | Порт | Подключить |", "|---|---|---|---|"]
-    rows += [f"| {i} | `{s}` | {pt} | [Подключить]({link((s, pt, sc))}) |" for i, (s, pt, sc) in enumerate(ok, 1)]
-    table = f"Обновлено: **{now}** · живых прокси: **{len(ok)}**\n\n" + "\n".join(rows)
+    head = ["| # | Сервер | Порт | Подключить |", "|---|---|---|---|"]
+    rows = [f"| {i} | `{s}` | {pt} | [Подключить]({link((s, pt, sc))}) |" for i, (s, pt, sc) in enumerate(ok, 1)]
+    table = f"Обновлено: **{now}** · живых прокси: **{len(ok)}**\n\n" + "\n".join(head + rows[:SHOWN])
+    if rows[SHOWN:]:
+        table += f"\n\n<details>\n<summary>Ещё {len(rows) - SHOWN}</summary>\n\n" + "\n".join(head + rows[SHOWN:]) + "\n\n</details>"
     readme = open("README.md", encoding="utf-8").read()
     readme = re.sub(r"(<!-- PROXIES:START -->).*?(<!-- PROXIES:END -->)", lambda m: f"{m.group(1)}\n{table}\n{m.group(2)}", readme, flags=re.S)
     open("README.md", "w", encoding="utf-8").write(readme)
