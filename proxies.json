@@ -1,6 +1,18 @@
 {
- "updated": "24.12.2026 21:58 UTC",
+ "updated": "25.12.2026 02:33 UTC",
  "proxies": [
+  {
+   "server": "covepath.brenktech.com",
+   "port": 8443,
+   "secret": "ee3d8ba8401e491a8776436118cc34bee8636f7665706174682e6272656e6b746563682e636f6d",
+   "link": "https://t.me/proxy?server=covepath.brenktech.com&port=8443&secret=ee3d8ba8401e491a8776436118cc34bee8636f7665706174682e6272656e6b746563682e636f6d"
+  },
+  {
+   "server": "bay.tarvenlogic.com",
+   "port": 443,
+   "secret": "eec5bbe0ed68c9f428239fa449e6d1a8b66261792e74617276656e6c6f6769632e636f6d",
+   "link": "https://t.me/proxy?server=bay.tarvenlogic.com&port=443&secret=eec5bbe0ed68c9f428239fa449e6d1a8b66261792e74617276656e6c6f6769632e636f6d"
+  },
   {
    "server": "birchridge.dornavolt.com",
    "port": 8443,
@@ -98,10 +110,10 @@
    "link": "https://t.me/proxy?server=garden.kelpmoor.xyz&port=8443&secret=eed0450101fce8281130d2793e5efdcaeb6f7a6f6e2e7275"
   },
   {
-   "server": "sprucetulip.paperteapot.com",
+   "server": "redflag.yazaebalsyadelatproxy.co.uk",
    "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c9473707275636574756c69702e7061706572746561706f742e636f6d",
-   "link": "https://t.me/proxy?server=sprucetulip.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9473707275636574756c69702e7061706572746561706f742e636f6d"
+   "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363",
+   "link": "https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
   },
   {
    "server": "media.mkim.click",
@@ -168,18 +180,6 @@
    "port": 8443,
    "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d76616c652e646f726e61766f6c742e636f6d",
    "link": "https://t.me/proxy?server=vale.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d76616c652e646f726e61766f6c742e636f6d"
-  },
-  {
-   "server": "river.tarvenlogic.com",
-   "port": 443,
-   "secret": "eef08e0e16ccedd775e13f9049d8ce27e272697665722e74617276656e6c6f6769632e636f6d",
-   "link": "https://t.me/proxy?server=river.tarvenlogic.com&port=443&secret=eef08e0e16ccedd775e13f9049d8ce27e272697665722e74617276656e6c6f6769632e636f6d"
-  },
-  {
-   "server": "media.davay.click",
-   "port": 443,
-   "secret": "ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b",
-   "link": "https://t.me/proxy?server=media.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b"
   }
  ]
 }
