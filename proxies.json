@@ -1,6 +1,36 @@
 {
- "updated": "26.12.2026 09:53 UTC",
+ "updated": "26.12.2026 16:21 UTC",
  "proxies": [
+  {
+   "server": "birchpath.dornavolt.com",
+   "port": 8443,
+   "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d6269726368706174682e646f726e61766f6c742e636f6d",
+   "link": "https://t.me/proxy?server=birchpath.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d6269726368706174682e646f726e61766f6c742e636f6d"
+  },
+  {
+   "server": "alderridge.brenktech.com",
+   "port": 8443,
+   "secret": "eebd2205f1edde1055bdaede93c0d4b68a616c64657272696467652e6272656e6b746563682e636f6d",
+   "link": "https://t.me/proxy?server=alderridge.brenktech.com&port=8443&secret=eebd2205f1edde1055bdaede93c0d4b68a616c64657272696467652e6272656e6b746563682e636f6d"
+  },
+  {
+   "server": "mist.tarvenlogic.com",
+   "port": 8443,
+   "secret": "eebd2205f1edde1055bdaede93c0d4b68a6d6973742e74617276656e6c6f6769632e636f6d",
+   "link": "https://t.me/proxy?server=mist.tarvenlogic.com&port=8443&secret=eebd2205f1edde1055bdaede93c0d4b68a6d6973742e74617276656e6c6f6769632e636f6d"
+  },
+  {
+   "server": "pine.kestrobyte.com",
+   "port": 8443,
+   "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d70696e652e6b657374726f627974652e636f6d",
+   "link": "https://t.me/proxy?server=pine.kestrobyte.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d70696e652e6b657374726f627974652e636f6d"
+  },
+  {
+   "server": "heathpath.dornavolt.com",
+   "port": 8443,
+   "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d6865617468706174682e646f726e61766f6c742e636f6d",
+   "link": "https://t.me/proxy?server=heathpath.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d6865617468706174682e646f726e61766f6c742e636f6d"
+  },
   {
    "server": "alderbrook.brenktech.com",
    "port": 8443,
@@ -74,34 +104,34 @@
    "link": "https://t.me/proxy?server=mist.ostrelcraft.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a16d6973742e6f737472656c63726166742e636f6d"
   },
   {
-   "server": "reef.dornavolt.com",
+   "server": "harvest.quincebarn.com",
    "port": 8443,
-   "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d726565662e646f726e61766f6c742e636f6d",
-   "link": "https://t.me/proxy?server=reef.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d726565662e646f726e61766f6c742e636f6d"
+   "secret": "ee0413462334fee9b94c621ffdcbe7313d72697665722e6b657374726f627974652e636f6d",
+   "link": "https://t.me/proxy?server=harvest.quincebarn.com&port=8443&secret=ee0413462334fee9b94c621ffdcbe7313d72697665722e6b657374726f627974652e636f6d"
   },
   {
-   "server": "pine.tarvenlogic.com",
+   "server": "orders.cedarbakes.com",
    "port": 8443,
-   "secret": "eef08e0e16ccedd775e13f9049d8ce27e270696e652e74617276656e6c6f6769632e636f6d",
-   "link": "https://t.me/proxy?server=pine.tarvenlogic.com&port=8443&secret=eef08e0e16ccedd775e13f9049d8ce27e270696e652e74617276656e6c6f6769632e636f6d"
+   "secret": "ee011b287b6a7ddf753db7793c7a32adfb6f616b2e74617276656e6c6f6769632e636f6d",
+   "link": "https://t.me/proxy?server=orders.cedarbakes.com&port=8443&secret=ee011b287b6a7ddf753db7793c7a32adfb6f616b2e74617276656e6c6f6769632e636f6d"
   },
   {
-   "server": "alderpath.brenktech.com",
-   "port": 443,
-   "secret": "eef08e0e16ccedd775e13f9049d8ce27e2616c646572706174682e6272656e6b746563682e636f6d",
-   "link": "https://t.me/proxy?server=alderpath.brenktech.com&port=443&secret=eef08e0e16ccedd775e13f9049d8ce27e2616c646572706174682e6272656e6b746563682e636f6d"
-  },
-  {
-   "server": "vale.dornavolt.com",
+   "server": "jams.quincebarn.com",
    "port": 8443,
-   "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d76616c652e646f726e61766f6c742e636f6d",
-   "link": "https://t.me/proxy?server=vale.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d76616c652e646f726e61766f6c742e636f6d"
+   "secret": "ee58f0001d8d9ae16356d3ca037a08c78372697665722e6b657374726f627974652e636f6d",
+   "link": "https://t.me/proxy?server=jams.quincebarn.com&port=8443&secret=ee58f0001d8d9ae16356d3ca037a08c78372697665722e6b657374726f627974652e636f6d"
   },
   {
-   "server": "river.tarvenlogic.com",
-   "port": 443,
-   "secret": "eef08e0e16ccedd775e13f9049d8ce27e272697665722e74617276656e6c6f6769632e636f6d",
-   "link": "https://t.me/proxy?server=river.tarvenlogic.com&port=443&secret=eef08e0e16ccedd775e13f9049d8ce27e272697665722e74617276656e6c6f6769632e636f6d"
+   "server": "tamarwood.com",
+   "port": 8443,
+   "secret": "eef4953155d15c81ac7c6e795788289aba616c646572706174682e6272656e6b746563682e636f6d",
+   "link": "https://t.me/proxy?server=tamarwood.com&port=8443&secret=eef4953155d15c81ac7c6e795788289aba616c646572706174682e6272656e6b746563682e636f6d"
+  },
+  {
+   "server": "cedarbakes.com",
+   "port": 8443,
+   "secret": "eef4953155d15c81ac7c6e795788289aba6f616b2e74617276656e6c6f6769632e636f6d",
+   "link": "https://t.me/proxy?server=cedarbakes.com&port=8443&secret=eef4953155d15c81ac7c6e795788289aba6f616b2e74617276656e6c6f6769632e636f6d"
   },
   {
    "server": "orchard.quincebarn.com",
@@ -150,36 +180,6 @@
    "port": 443,
    "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a16261792e6f737472656c63726166742e636f6d",
    "link": "https://t.me/proxy?server=bay.ostrelcraft.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a16261792e6f737472656c63726166742e636f6d"
-  },
-  {
-   "server": "pineridge.paperteapot.com",
-   "port": 8443,
-   "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a170696e6572696467652e7061706572746561706f742e636f6d",
-   "link": "https://t.me/proxy?server=pineridge.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e6572696467652e7061706572746561706f742e636f6d"
-  },
-  {
-   "server": "bay.ostrelcraft.com",
-   "port": 8443,
-   "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a16261792e6f737472656c63726166742e636f6d",
-   "link": "https://t.me/proxy?server=bay.ostrelcraft.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a16261792e6f737472656c63726166742e636f6d"
-  },
-  {
-   "server": "heathhaven.dornavolt.com",
-   "port": 8443,
-   "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d6865617468686176656e2e646f726e61766f6c742e636f6d",
-   "link": "https://t.me/proxy?server=heathhaven.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d6865617468686176656e2e646f726e61766f6c742e636f6d"
-  },
-  {
-   "server": "birchbrook.dornavolt.com",
-   "port": 8443,
-   "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d626972636862726f6f6b2e646f726e61766f6c742e636f6d",
-   "link": "https://t.me/proxy?server=birchbrook.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d626972636862726f6f6b2e646f726e61766f6c742e636f6d"
-  },
-  {
-   "server": "alderlake.brenktech.com",
-   "port": 8443,
-   "secret": "eebd2205f1edde1055bdaede93c0d4b68a616c6465726c616b652e6272656e6b746563682e636f6d",
-   "link": "https://t.me/proxy?server=alderlake.brenktech.com&port=8443&secret=eebd2205f1edde1055bdaede93c0d4b68a616c6465726c616b652e6272656e6b746563682e636f6d"
   }
  ]
 }
