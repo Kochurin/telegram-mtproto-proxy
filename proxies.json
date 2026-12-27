@@ -1,6 +1,12 @@
 {
- "updated": "26.12.2026 20:51 UTC",
+ "updated": "27.12.2026 00:43 UTC",
  "proxies": [
+  {
+   "server": "heathhaven.dornavolt.com",
+   "port": 8443,
+   "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d6865617468686176656e2e646f726e61766f6c742e636f6d",
+   "link": "https://t.me/proxy?server=heathhaven.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d6865617468686176656e2e646f726e61766f6c742e636f6d"
+  },
   {
    "server": "birchbrook.dornavolt.com",
    "port": 8443,
@@ -96,12 +102,6 @@
    "port": 443,
    "secret": "ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b",
    "link": "https://t.me/proxy?server=media.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b"
-  },
-  {
-   "server": "birchbrook.dornavolt.com",
-   "port": 443,
-   "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d626972636862726f6f6b2e646f726e61766f6c742e636f6d",
-   "link": "https://t.me/proxy?server=birchbrook.dornavolt.com&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d626972636862726f6f6b2e646f726e61766f6c742e636f6d"
   },
   {
    "server": "redflag.yazaebalsyadelatproxy.co.uk",

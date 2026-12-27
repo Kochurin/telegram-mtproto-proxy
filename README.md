@@ -22,33 +22,33 @@
 ## Список
 
 <!-- PROXIES:START -->
-Обновлено: **26.12.2026 20:51 UTC** · живых прокси: **30**
+Обновлено: **27.12.2026 00:43 UTC** · живых прокси: **30**
 
 | # | Сервер | Порт | Подключить |
 |---|---|---|---|
-| 1 | `birchbrook.dornavolt.com` | 8443 | [Подключить](https://t.me/proxy?server=birchbrook.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d626972636862726f6f6b2e646f726e61766f6c742e636f6d) |
-| 2 | `alderlake.brenktech.com` | 8443 | [Подключить](https://t.me/proxy?server=alderlake.brenktech.com&port=8443&secret=eebd2205f1edde1055bdaede93c0d4b68a616c6465726c616b652e6272656e6b746563682e636f6d) |
-| 3 | `ash.tarvenlogic.com` | 8443 | [Подключить](https://t.me/proxy?server=ash.tarvenlogic.com&port=8443&secret=eebd2205f1edde1055bdaede93c0d4b68a6173682e74617276656e6c6f6769632e636f6d) |
-| 4 | `heathlake.dornavolt.com` | 8443 | [Подключить](https://t.me/proxy?server=heathlake.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d68656174686c616b652e646f726e61766f6c742e636f6d) |
-| 5 | `birchpath.dornavolt.com` | 8443 | [Подключить](https://t.me/proxy?server=birchpath.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d6269726368706174682e646f726e61766f6c742e636f6d) |
-| 6 | `alderridge.brenktech.com` | 8443 | [Подключить](https://t.me/proxy?server=alderridge.brenktech.com&port=8443&secret=eebd2205f1edde1055bdaede93c0d4b68a616c64657272696467652e6272656e6b746563682e636f6d) |
-| 7 | `mist.tarvenlogic.com` | 8443 | [Подключить](https://t.me/proxy?server=mist.tarvenlogic.com&port=8443&secret=eebd2205f1edde1055bdaede93c0d4b68a6d6973742e74617276656e6c6f6769632e636f6d) |
-| 8 | `pine.kestrobyte.com` | 8443 | [Подключить](https://t.me/proxy?server=pine.kestrobyte.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d70696e652e6b657374726f627974652e636f6d) |
-| 9 | `heathpath.dornavolt.com` | 8443 | [Подключить](https://t.me/proxy?server=heathpath.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d6865617468706174682e646f726e61766f6c742e636f6d) |
-| 10 | `alderbrook.brenktech.com` | 8443 | [Подключить](https://t.me/proxy?server=alderbrook.brenktech.com&port=8443&secret=eebd2205f1edde1055bdaede93c0d4b68a616c64657262726f6f6b2e6272656e6b746563682e636f6d) |
+| 1 | `heathhaven.dornavolt.com` | 8443 | [Подключить](https://t.me/proxy?server=heathhaven.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d6865617468686176656e2e646f726e61766f6c742e636f6d) |
+| 2 | `birchbrook.dornavolt.com` | 8443 | [Подключить](https://t.me/proxy?server=birchbrook.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d626972636862726f6f6b2e646f726e61766f6c742e636f6d) |
+| 3 | `alderlake.brenktech.com` | 8443 | [Подключить](https://t.me/proxy?server=alderlake.brenktech.com&port=8443&secret=eebd2205f1edde1055bdaede93c0d4b68a616c6465726c616b652e6272656e6b746563682e636f6d) |
+| 4 | `ash.tarvenlogic.com` | 8443 | [Подключить](https://t.me/proxy?server=ash.tarvenlogic.com&port=8443&secret=eebd2205f1edde1055bdaede93c0d4b68a6173682e74617276656e6c6f6769632e636f6d) |
+| 5 | `heathlake.dornavolt.com` | 8443 | [Подключить](https://t.me/proxy?server=heathlake.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d68656174686c616b652e646f726e61766f6c742e636f6d) |
+| 6 | `birchpath.dornavolt.com` | 8443 | [Подключить](https://t.me/proxy?server=birchpath.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d6269726368706174682e646f726e61766f6c742e636f6d) |
+| 7 | `alderridge.brenktech.com` | 8443 | [Подключить](https://t.me/proxy?server=alderridge.brenktech.com&port=8443&secret=eebd2205f1edde1055bdaede93c0d4b68a616c64657272696467652e6272656e6b746563682e636f6d) |
+| 8 | `mist.tarvenlogic.com` | 8443 | [Подключить](https://t.me/proxy?server=mist.tarvenlogic.com&port=8443&secret=eebd2205f1edde1055bdaede93c0d4b68a6d6973742e74617276656e6c6f6769632e636f6d) |
+| 9 | `pine.kestrobyte.com` | 8443 | [Подключить](https://t.me/proxy?server=pine.kestrobyte.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d70696e652e6b657374726f627974652e636f6d) |
+| 10 | `heathpath.dornavolt.com` | 8443 | [Подключить](https://t.me/proxy?server=heathpath.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d6865617468706174682e646f726e61766f6c742e636f6d) |
 
 <details>
 <summary>Ещё 20</summary>
 
 | # | Сервер | Порт | Подключить |
 |---|---|---|---|
-| 11 | `covebrook.brenktech.com` | 8443 | [Подключить](https://t.me/proxy?server=covebrook.brenktech.com&port=8443&secret=eebd2205f1edde1055bdaede93c0d4b68a636f766562726f6f6b2e6272656e6b746563682e636f6d) |
-| 12 | `rabotaetwork.lol` | 443 | [Подключить](https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c) |
-| 13 | `heathbrook.dornavolt.com` | 8443 | [Подключить](https://t.me/proxy?server=heathbrook.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d686561746862726f6f6b2e646f726e61766f6c742e636f6d) |
-| 14 | `yostavpn.casacam.net` | 443 | [Подключить](https://t.me/proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574) |
-| 15 | `media.mkim.click` | 443 | [Подключить](https://t.me/proxy?server=media.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b) |
-| 16 | `media.kimt.click` | 443 | [Подключить](https://t.me/proxy?server=media.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b) |
-| 17 | `birchbrook.dornavolt.com` | 443 | [Подключить](https://t.me/proxy?server=birchbrook.dornavolt.com&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d626972636862726f6f6b2e646f726e61766f6c742e636f6d) |
+| 11 | `alderbrook.brenktech.com` | 8443 | [Подключить](https://t.me/proxy?server=alderbrook.brenktech.com&port=8443&secret=eebd2205f1edde1055bdaede93c0d4b68a616c64657262726f6f6b2e6272656e6b746563682e636f6d) |
+| 12 | `covebrook.brenktech.com` | 8443 | [Подключить](https://t.me/proxy?server=covebrook.brenktech.com&port=8443&secret=eebd2205f1edde1055bdaede93c0d4b68a636f766562726f6f6b2e6272656e6b746563682e636f6d) |
+| 13 | `rabotaetwork.lol` | 443 | [Подключить](https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c) |
+| 14 | `heathbrook.dornavolt.com` | 8443 | [Подключить](https://t.me/proxy?server=heathbrook.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d686561746862726f6f6b2e646f726e61766f6c742e636f6d) |
+| 15 | `yostavpn.casacam.net` | 443 | [Подключить](https://t.me/proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574) |
+| 16 | `media.mkim.click` | 443 | [Подключить](https://t.me/proxy?server=media.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b) |
+| 17 | `media.kimt.click` | 443 | [Подключить](https://t.me/proxy?server=media.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b) |
 | 18 | `redflag.yazaebalsyadelatproxy.co.uk` | 443 | [Подключить](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) |
 | 19 | `vseti.lol` | 443 | [Подключить](https://t.me/proxy?server=vseti.lol&port=443&secret=ee2a2fde6145109dee685fb20442f2012376736574692e6c6f6c) |
 | 20 | `redflag.yazaebalsyadelatproxy.uk` | 443 | [Подключить](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) |
