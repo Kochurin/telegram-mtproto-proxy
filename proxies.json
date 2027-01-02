@@ -1,5 +1,5 @@
 {
- "updated": "01.01.2027 22:44 UTC",
+ "updated": "02.01.2027 03:27 UTC",
  "proxies": [
   {
    "server": "www.tgda.best",
@@ -80,6 +80,12 @@
    "link": "https://t.me/proxy?server=harvest.quincebarn.com&port=8443&secret=ee317652717e80e79de024ab72af5c7d9072697665722e6b657374726f627974652e636f6d"
   },
   {
+   "server": "novii-god.subaru-volga.com",
+   "port": 443,
+   "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
+   "link": "https://t.me/proxy?server=novii-god.subaru-volga.com&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65"
+  },
+  {
    "server": "kitty.murka.fun",
    "port": 443,
    "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
@@ -132,12 +138,6 @@
    "port": 8443,
    "secret": "eea3be41cad43a470f210f0523f00082fb61736862726f6f6b2e7061706572746561706f742e636f6d",
    "link": "https://t.me/proxy?server=broth.thymeladle.com&port=8443&secret=eea3be41cad43a470f210f0523f00082fb61736862726f6f6b2e7061706572746561706f742e636f6d"
-  },
-  {
-   "server": "REDFLAG.yaZAEBALSYAdelatproxy.uk",
-   "port": 443,
-   "secret": "ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343",
-   "link": "https://t.me/proxy?server=REDFLAG.yaZAEBALSYAdelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343"
   },
   {
    "server": "delivery.tamarwood.com",

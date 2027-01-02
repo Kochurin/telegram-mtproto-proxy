@@ -22,7 +22,7 @@
 ## Список
 
 <!-- PROXIES:START -->
-Обновлено: **01.01.2027 22:44 UTC** · живых прокси: **30**
+Обновлено: **02.01.2027 03:27 UTC** · живых прокси: **30**
 
 | # | Сервер | Порт | Подключить |
 |---|---|---|---|
@@ -45,16 +45,16 @@
 | 11 | `crust.lanternloaf.com` | 8443 | [Подключить](https://t.me/proxy?server=crust.lanternloaf.com&port=8443&secret=ee39ef9f1910d5dae517d66947ecb76a626865617468706174682e646f726e61766f6c742e636f6d) |
 | 12 | `www.zone51.website` | 443 | [Подключить](https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465) |
 | 13 | `harvest.quincebarn.com` | 8443 | [Подключить](https://t.me/proxy?server=harvest.quincebarn.com&port=8443&secret=ee317652717e80e79de024ab72af5c7d9072697665722e6b657374726f627974652e636f6d) |
-| 14 | `kitty.murka.fun` | 443 | [Подключить](https://t.me/proxy?server=kitty.murka.fun&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
-| 15 | `bakes.brambleoven.com` | 8443 | [Подключить](https://t.me/proxy?server=bakes.brambleoven.com&port=8443&secret=eee4f13e7aab5e45477e14ec409a83c4a770696e6572696467652e7061706572746561706f742e636f6d) |
-| 16 | `soups.thymeladle.com` | 8443 | [Подключить](https://t.me/proxy?server=soups.thymeladle.com&port=8443&secret=eee4f13e7aab5e45477e14ec409a83c4a761736862726f6f6b2e7061706572746561706f742e636f6d) |
-| 17 | `valenki.kemerovo.online` | 443 | [Подключить](https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
-| 18 | `chak-chak.kemerovo.online` | 443 | [Подключить](https://t.me/proxy?server=chak-chak.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65) |
-| 19 | `thymeladle.com` | 8443 | [Подключить](https://t.me/proxy?server=thymeladle.com&port=8443&secret=ee1a667ea0ac9e683498e456efe657202061736862726f6f6b2e7061706572746561706f742e636f6d) |
-| 20 | `brambleoven.com` | 8443 | [Подключить](https://t.me/proxy?server=brambleoven.com&port=8443&secret=ee1a667ea0ac9e683498e456efe657202070696e6572696467652e7061706572746561706f742e636f6d) |
-| 21 | `aldermeadow.brenktech.com` | 8443 | [Подключить](https://t.me/proxy?server=aldermeadow.brenktech.com&port=8443&secret=eef08e0e16ccedd775e13f9049d8ce27e2616c6465726d6561646f772e6272656e6b746563682e636f6d) |
-| 22 | `broth.thymeladle.com` | 8443 | [Подключить](https://t.me/proxy?server=broth.thymeladle.com&port=8443&secret=eea3be41cad43a470f210f0523f00082fb61736862726f6f6b2e7061706572746561706f742e636f6d) |
-| 23 | `REDFLAG.yaZAEBALSYAdelatproxy.uk` | 443 | [Подключить](https://t.me/proxy?server=REDFLAG.yaZAEBALSYAdelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343) |
+| 14 | `novii-god.subaru-volga.com` | 443 | [Подключить](https://t.me/proxy?server=novii-god.subaru-volga.com&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65) |
+| 15 | `kitty.murka.fun` | 443 | [Подключить](https://t.me/proxy?server=kitty.murka.fun&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
+| 16 | `bakes.brambleoven.com` | 8443 | [Подключить](https://t.me/proxy?server=bakes.brambleoven.com&port=8443&secret=eee4f13e7aab5e45477e14ec409a83c4a770696e6572696467652e7061706572746561706f742e636f6d) |
+| 17 | `soups.thymeladle.com` | 8443 | [Подключить](https://t.me/proxy?server=soups.thymeladle.com&port=8443&secret=eee4f13e7aab5e45477e14ec409a83c4a761736862726f6f6b2e7061706572746561706f742e636f6d) |
+| 18 | `valenki.kemerovo.online` | 443 | [Подключить](https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
+| 19 | `chak-chak.kemerovo.online` | 443 | [Подключить](https://t.me/proxy?server=chak-chak.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65) |
+| 20 | `thymeladle.com` | 8443 | [Подключить](https://t.me/proxy?server=thymeladle.com&port=8443&secret=ee1a667ea0ac9e683498e456efe657202061736862726f6f6b2e7061706572746561706f742e636f6d) |
+| 21 | `brambleoven.com` | 8443 | [Подключить](https://t.me/proxy?server=brambleoven.com&port=8443&secret=ee1a667ea0ac9e683498e456efe657202070696e6572696467652e7061706572746561706f742e636f6d) |
+| 22 | `aldermeadow.brenktech.com` | 8443 | [Подключить](https://t.me/proxy?server=aldermeadow.brenktech.com&port=8443&secret=eef08e0e16ccedd775e13f9049d8ce27e2616c6465726d6561646f772e6272656e6b746563682e636f6d) |
+| 23 | `broth.thymeladle.com` | 8443 | [Подключить](https://t.me/proxy?server=broth.thymeladle.com&port=8443&secret=eea3be41cad43a470f210f0523f00082fb61736862726f6f6b2e7061706572746561706f742e636f6d) |
 | 24 | `delivery.tamarwood.com` | 8443 | [Подключить](https://t.me/proxy?server=delivery.tamarwood.com&port=8443&secret=eed5cb56665653f49f075dbe5eff5800c8616c646572706174682e6272656e6b746563682e636f6d) |
 | 25 | `antenna-mzt.live` | 443 | [Подключить](https://t.me/proxy?server=antenna-mzt.live&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665) |
 | 26 | `menu.cedarbakes.com` | 8443 | [Подключить](https://t.me/proxy?server=menu.cedarbakes.com&port=8443&secret=eed2bdbf8954f61d76c2e7eb79dd6d61ea6f616b2e74617276656e6c6f6769632e636f6d) |
